@@ -44,7 +44,7 @@
     "apply_url": "https://www.discover.com/credit-cards/cash-back/it-card/",
     "source_url": "https://www.discover.com/credit-cards/cash-back/it-card/",
     "image_url": "https://ecm.capitalone.com/WCM/dfs-card/products/itblue_card/rdesktop.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "discover-it-chrome",
@@ -85,7 +85,7 @@
     "apply_url": "https://www.discover.com/credit-cards/cash-back/chrome/",
     "source_url": "https://www.discover.com/credit-cards/cash-back/chrome/",
     "image_url": "https://ecm.capitalone.com/WCM/dfs-card/products/itchrome_card/rdesktop.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "discover-it-miles",
@@ -118,7 +118,7 @@
     "apply_url": "https://www.discover.com/credit-cards/travel/",
     "source_url": "https://www.discover.com/credit-cards/travel/",
     "image_url": "https://ecm.capitalone.com/WCM/dfs-card/products/itmiles_card/rdesktop.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "discover-it-balance-transfer",
@@ -167,7 +167,7 @@
     "apply_url": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
     "source_url": "https://www.discover.com/credit-cards/balance-transfer-credit-cards/cash-back-bt-card/",
     "image_url": "https://ecm.capitalone.com/WCM/dfs-card/products/it-card/rdesktop.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "discover-it-student-cash-back",
@@ -211,7 +211,7 @@
     "apply_url": "https://www.discover.com/credit-cards/student-credit-card/it-card/",
     "source_url": "https://www.discover.com/credit-cards/student-credit-card/it-card/",
     "image_url": "https://ecm.capitalone.com/WCM/dfs-card/products/itiridescent_card/rdesktop.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "discover-it-student-chrome",
@@ -255,7 +255,7 @@
     "apply_url": "https://www.discover.com/credit-cards/student-credit-card/chrome-card/",
     "source_url": "https://www.discover.com/credit-cards/student-credit-card/chrome-card/",
     "image_url": "https://ecm.capitalone.com/WCM/dfs-card/products/itchrome_card/rdesktop.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "discover-it-secured",
@@ -304,7 +304,7 @@
     "apply_url": "https://www.discover.com/credit-cards/secured-credit-card/",
     "source_url": "https://www.discover.com/credit-cards/secured-credit-card/",
     "image_url": "https://ecm.capitalone.com/WCM/dfs-card/products/itblue_card/rdesktop.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "discover-it-nhl",
@@ -349,6 +349,6 @@
     "apply_url": "https://www.discover.com/credit-cards/cash-back/nhl-card/",
     "source_url": "https://www.discover.com/credit-cards/cash-back/nhl-card/",
     "image_url": "https://ecm.capitalone.com/WCM/dfs-card/products/itnhlshield_card/rdesktop.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   }
 ]

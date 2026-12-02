@@ -37,7 +37,7 @@
     "apply_url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
     "source_url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
     "image_url": "https://creditcards.wellsfargo.com/rv/next/images/cards/active-cash.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "wellsfargo-autograph",
@@ -174,7 +174,7 @@
     "apply_url": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card/",
     "source_url": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card/",
     "image_url": "https://creditcards.wellsfargo.com/rv/next/images/cards/autograph-journey.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "wellsfargo-reflect",
@@ -210,7 +210,7 @@
     "apply_url": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
     "source_url": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
     "image_url": "https://creditcards.wellsfargo.com/rv/next/images/cards/reflect.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "wellsfargo-one-key",
@@ -270,7 +270,7 @@
     "apply_url": "https://creditcards.wellsfargo.com/one-key-credit-card/",
     "source_url": "https://creditcards.wellsfargo.com/one-key-credit-card/",
     "image_url": "https://creditcards.wellsfargo.com/rv/next/images/cards/one-key.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "wellsfargo-choice-privileges",
@@ -321,7 +321,7 @@
     "apply_url": "https://creditcards.wellsfargo.com/",
     "source_url": "https://creditcards.wellsfargo.com/",
     "image_url": "https://creditcards.wellsfargo.com/rv/next/images/cards/choice-privileges.webp",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "notes": "Listed on the Wells Fargo card index; no dedicated product-page link was exposed there, so source_url is the index."
   },
   {
@@ -373,7 +373,7 @@
     "apply_url": "https://creditcards.wellsfargo.com/",
     "source_url": "https://creditcards.wellsfargo.com/",
     "image_url": "https://creditcards.wellsfargo.com/rv/next/images/cards/choice-privileges-select.webp",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "notes": "Listed on the Wells Fargo card index; no dedicated product-page link was exposed there, so source_url is the index."
   }
 ]

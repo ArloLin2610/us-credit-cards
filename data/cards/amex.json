@@ -197,7 +197,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
     "image_url": "https://www.aexp-static.com/online/myca/shared/summary/cardasset/images/NUS000000363_480x304_STRAIGHT_96.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "amex-gold",
@@ -343,7 +343,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
     "image_url": "https://www.aexp-static.com/online/myca/shared/summary/cardasset/images/NUS000000174_480x304_STRAIGHT_96.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "amex-blue-cash-preferred",
@@ -425,7 +425,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000264_480x304_straight_withname.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "notes": "FX fee text on page was truncated at \"2\"; Amex consumer cards with an FX fee charge 2.7% — confirm on Rates & Fees."
   },
   {
@@ -507,7 +507,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000305_480x304_straight_withname.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "notes": "FX fee text on page was truncated at \"2\"; confirm 2.7% on Rates & Fees."
   },
   {
@@ -555,7 +555,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000386_480x304_straight_withname.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "amex-delta-gold",
@@ -654,7 +654,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000385_480x304_straight_withname.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "amex-delta-platinum",
@@ -772,7 +772,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000384_480x304_straight_withname.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "amex-delta-reserve",
@@ -869,7 +869,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000383_480x304_straight_withname.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "notes": "Sky Club access wording not captured verbatim from the page text this session; verify visit limits."
   },
   {
@@ -922,7 +922,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000327_480x304_straight_withname.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "amex-hilton-surpass",
@@ -1102,7 +1102,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000329_480x304_straight_withname.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "amex-marriott-bevy",
@@ -1158,7 +1158,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000311_480x304_straight_withname.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "amex-marriott-brilliant",
@@ -1264,7 +1264,7 @@
     "apply_url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
     "source_url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
     "image_url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000313_480x304_straight_withname.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "tags": [
       "lounge"
     ]
