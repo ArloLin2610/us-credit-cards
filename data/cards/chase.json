@@ -103,7 +103,7 @@
     "apply_url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
     "source_url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/sapphire-preferredcard2026.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-sapphire-reserve",
@@ -298,7 +298,7 @@
     "apply_url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
     "source_url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/sapphire_reserve_card_Halo.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-freedom-unlimited",
@@ -361,7 +361,7 @@
     "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
     "source_url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/freedom_unlimited_card_alt.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-freedom-flex",
@@ -437,7 +437,7 @@
     "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
     "source_url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/freedom_flex_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-freedom-rise",
@@ -474,7 +474,7 @@
     "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
     "source_url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/freedom_rise_alt_card2.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-slate",
@@ -506,7 +506,7 @@
     "apply_url": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
     "source_url": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/slate_dagger_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-united-explorer",
@@ -657,7 +657,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_explorer_new_card.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "tags": [
       "lounge"
     ]
@@ -814,7 +814,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_quest_new_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-united-gateway",
@@ -883,7 +883,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_gateway_new_ribbon_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-united-club",
@@ -1024,7 +1024,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_club_new_infinite_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-southwest-plus",
@@ -1103,7 +1103,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_plus_card_New.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-southwest-priority",
@@ -1178,7 +1178,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_priority_card-2.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-southwest-premier",
@@ -1257,7 +1257,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_premier_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-marriott-boundless",
@@ -1335,7 +1335,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/marriott-bonvoy-boundless-card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-marriott-bountiful",
@@ -1390,7 +1390,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/marriott_bonvoy_bountiful_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-marriott-bold",
@@ -1449,7 +1449,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/marriott_bonvoy_bold_card_NAF.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-ihg-premier-select",
@@ -1567,7 +1567,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ihg_premier_select_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-ihg-premier",
@@ -1685,7 +1685,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ihgpremiercardart2026.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-ihg-one-rewards",
@@ -1746,7 +1746,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ihg-one-rewardscard.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-world-of-hyatt",
@@ -1807,7 +1807,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/world_of_hyatt_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-disney-inspire",
@@ -1913,7 +1913,7 @@
     "apply_url": "https://creditcards.chase.com/rewards-credit-cards/disney/inspire",
     "source_url": "https://creditcards.chase.com/rewards-credit-cards/disney/inspire",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/disney-inspire.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-disney-premier",
@@ -1972,7 +1972,7 @@
     "apply_url": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
     "source_url": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/disney_sleeping_beauty_premier_vs_Jan_2026.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-disney-visa",
@@ -2016,7 +2016,7 @@
     "apply_url": "https://creditcards.chase.com/rewards-credit-cards/disney/rewards",
     "source_url": "https://creditcards.chase.com/rewards-credit-cards/disney/rewards",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/disney_vintage_mickey_Jan_2026.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-prime-visa",
@@ -2075,7 +2075,7 @@
     "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
     "source_url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/prime-visa.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-amazon-visa",
@@ -2130,7 +2130,7 @@
     "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards",
     "source_url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/amazon-visa.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-aeroplan",
@@ -2213,7 +2213,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/AirCanada_Aeroplan_cardart.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-british-airways",
@@ -2287,7 +2287,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/british-airways.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-aer-lingus",
@@ -2339,7 +2339,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/aer_lingus_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-iberia",
@@ -2391,7 +2391,7 @@
     "apply_url": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
     "source_url": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/iberia_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-doordash",
@@ -2451,7 +2451,7 @@
     "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
     "source_url": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/doordash_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "chase-instacart",
@@ -2512,6 +2512,6 @@
     "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
     "source_url": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
     "image_url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/instacart_card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   }
 ]

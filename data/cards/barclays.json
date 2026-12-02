@@ -51,7 +51,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/jetblue-card/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/jetblue-card/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/JBM_card_NoFee_WM_Angle_359x246_L.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "barclays-jetblue-plus",
@@ -127,7 +127,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/JBE_card_Plus_WE_Angle_359x246_L.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "barclays-jetblue-premier",
@@ -230,7 +230,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/JBP_CD_card_Premier_WE_Angle_359x246_L.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "barclays-wyndham-earner",
@@ -292,7 +292,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/Wyndham_3x2_AngledCard_Earner_399x245.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "notes": "Network (Visa) not confirmed from page text."
   },
   {
@@ -353,7 +353,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/Wyndham_3x2_AngledCard_Earner-Plus_399x245.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "notes": "Network (Visa) not confirmed from page text."
   },
   {
@@ -467,7 +467,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/Wyndham_3x2_AngledCard_Earner-Premier_399x245.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "notes": "Network (Visa) not confirmed from page text."
   },
   {
@@ -544,7 +544,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-front/EKE_LP_Card_SkywardsPrem_320x205.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "barclays-emirates-rewards",
@@ -600,7 +600,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-front/EKS_card_Rewards_359x227.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "barclays-miles-and-more",
@@ -652,7 +652,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/LFT_card_Lufthansa_WE_Angle_359x246_L.png",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "tags": [
       "lounge"
     ]
@@ -771,7 +771,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/breeze-airways/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/breeze-airways/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/credit-card/breeze/card/BRZ_card_wMoneyBadge_CardDetails_359x226.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "barclays-aarp-essential",
@@ -823,7 +823,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/card-plastic/card-angled/ARE_card_rRGB_Essential_6146_359x246_Angle_L.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "barclays-aarp-travel",
@@ -875,7 +875,7 @@
     "apply_url": "https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard/",
     "source_url": "https://cards.barclaycardus.com/banking/cards/aarp-travel-rewards-mastercard/",
     "image_url": "https://cards.barclaycardus.com/content/dam/bcuspublic/credit-card/aarp/card-art/ART_card_rCMY_Travel_WM_5492_359x246_angle_L.png-Medium.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "barclays-upromise",

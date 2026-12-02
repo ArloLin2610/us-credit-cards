@@ -30,7 +30,7 @@
     "apply_url": "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html",
     "source_url": "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html",
     "image_url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/photo-bank-smartly-card-art.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "usbank-shield",
@@ -71,7 +71,7 @@
     "apply_url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
     "source_url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html",
     "image_url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/shield-credit-card-transparent.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "usbank-cash-plus",
@@ -133,7 +133,7 @@
     "apply_url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
     "source_url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
     "image_url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/photo-cash-plus-signature-lg.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "usbank-altitude-connect",
@@ -208,7 +208,7 @@
     "apply_url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
     "source_url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
     "image_url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/photo-altitude-connect-consumer.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "usbank-altitude-go",
@@ -284,7 +284,7 @@
     "apply_url": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
     "source_url": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
     "image_url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/altitude-go-visa-signature-credit-card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "usbank-altitude-go-secured",
@@ -345,7 +345,7 @@
     "apply_url": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
     "source_url": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html",
     "image_url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/altitude-go-secured-credit-card.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "usbank-cash-plus-secured",
@@ -406,7 +406,7 @@
     "apply_url": "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
     "source_url": "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html",
     "image_url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/cash-plus-secured-lg.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "usbank-secured",
@@ -439,6 +439,6 @@
     "apply_url": "https://www.usbank.com/credit-cards/secured-visa-credit-card.html",
     "source_url": "https://www.usbank.com/credit-cards/secured-visa-credit-card.html",
     "image_url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/photo-classic-secured-visa-vertical-2x3.png",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   }
 ]

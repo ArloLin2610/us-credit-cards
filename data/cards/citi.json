@@ -163,7 +163,7 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
     "source_url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-premier-credit-card/citi-strata-premier-credit-card_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "citi-strata-elite",
@@ -277,7 +277,7 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
     "source_url": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-elite-credit-card/citi-strata-elite-credit-card_306x192.webp",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "tags": [
       "lounge"
     ]
@@ -355,7 +355,7 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-strata-credit-card",
     "source_url": "https://www.citi.com/credit-cards/citi-strata-credit-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-credit-card/citi-strata-credit-card_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "citi-costco-anywhere",
@@ -421,7 +421,7 @@
     "apply_url": "https://www.citi.com/credit-cards/costco-anywhere-visa-card",
     "source_url": "https://www.citi.com/credit-cards/costco-anywhere-visa-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-costco-anywhere-visa-credit-card/citi-costco-anywhere-visa-credit-card_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "citi-aadvantage-platinum-select",
@@ -606,7 +606,7 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
     "source_url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-executive-world-legend-mastercard/citi-aadvantage-executive-world-legend-mastercard_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "citi-aadvantage-globe",
@@ -711,7 +711,7 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
     "source_url": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-globe-mastercard/citi-aadvantage-globe-mastercard_306x192.webp",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-02",
     "tags": [
       "lounge"
     ]
@@ -769,7 +769,7 @@
     "apply_url": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card",
     "source_url": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/aadvantage-mile-up-credit-card/aadvantage-mile-up-credit-card_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "citi-diamond-preferred",
@@ -805,7 +805,7 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
     "source_url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-diamond-preferred-credit-card/citi-diamond-preferred-credit-card_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "citi-simplicity",
@@ -841,7 +841,7 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
     "source_url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-simplicity-credit-card/citi-simplicity-credit-card_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "citi-secured",
@@ -875,7 +875,7 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-secured-credit-card",
     "source_url": "https://www.citi.com/credit-cards/citi-secured-credit-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-secured-credit-card/citi-secured-credit-card_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   },
   {
     "id": "citi-att-points-plus",
@@ -948,6 +948,6 @@
     "apply_url": "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card",
     "source_url": "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card",
     "image_url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-att-pointsplus-credit-card/citi-att-pointsplus-credit-card_306x192.webp",
-    "last_verified": "2026-11-16"
+    "last_verified": "2026-12-02"
   }
 ]
